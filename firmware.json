@@ -2,5 +2,5 @@
   "version": "1.0.1",
   "target_machines": ["1"],
   "firmware_url": "https://raw.githubusercontent.com/MohamedAbdelBaset98/Test_OTA_Updates/main/releases/firmware.bin",
-  "sha256": "02430AF5DE98FFC3BAE550D013EF061A1C700168E0C72BF72022BE29FABDEE2B"
+  "sha256": "2D8A405781894423D0932CFA28FBC6FABC51C1ADC9BEA75193BBA6D06C626160"
 }
